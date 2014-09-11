@@ -1,0 +1,1 @@
+This page gives an overview of which features of PDF 1.7 are implemented in HexaPDF.
