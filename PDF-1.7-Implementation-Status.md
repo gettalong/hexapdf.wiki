@@ -1,0 +1,61 @@
+This page gives an overview of which features of PDF 1.7 are implemented in HexaPDF.
+
+At a glance: Reading and writing files with and without encryption works. Slightly damaged files can also be read, however, files with a damaged cross-reference table can not. Validation is available for all implemented dictionary types.
+
+
+| PDF 1.7 Feature | Status | Comment |
+|------|:------:|---|
+| 1 **Scope** |  | Just info |
+| 2 **Conformance** |  | Just info |
+| 3 **Normative references** |  | A list of reference docs |
+| 4 **Terms and definitions** |  | A list of PDF related terms |
+| 5 **Notation** |  | Just info |
+| 6 **Version Designations** |  | Just info |
+| 7 **Syntax** | | |
+| 7.1 General | ☑ | Just info |
+| 7.2 Lexical Conventions | ☑ | |
+| 7.3 Objects | ☑ | |
+| 7.4 **Filters** | | |
+| 7.4.1 General | ☑ | |
+| 7.4.2 ASCIIHexDecode Filter | ☑ | |
+| 7.4.3 ASCII85Decode Filter | ☑ | |
+| 7.4.4 LZWDecode and FlateDecode Filters | ☑ | Parameter "EarlyChange" is not supported |
+| 7.4.5 RunLengthDecode Filter | ☑ | |
+| 7.4.6 CCITTFaxDecode Filter | ☑ | Implemented as pass-through |
+| 7.4.7 JBIG2Decode Filter | ☑ | Implemented as pass-through |
+| 7.4.8 DCTDecode Filter | ☑ | Implemented as pass-through |
+| 7.4.9 JPXDecode Filter | ☑ | Implemented as pass-through |
+| 7.4.10 Crypt Filter | ☐ | |
+| 7.5 **File Structure** | | |
+| 7.5.1 General | ☑ | |
+| 7.5.2 File Header | ☑ | |
+| 7.5.3 Body | ☑ | |
+| 7.5.4 Cross-Reference Table | ☑ | |
+| 7.5.5 File Trailer | ☑ | |
+| 7.5.6 Incremental Updates | ☑ | Read only |
+| 7.5.7 Object Streams | ☑ | |
+| 7.5.8 Cross-Reference Streams | ☑ | |
+| 7.6 **Encryption** | | Followed PDF2.0 spec|
+| 7.6.1 General | ☑ | |
+| 7.6.2 General Encryption Algorithm | ☑ | |
+| 7.6.3 Standard Security Handler | ☑ | |
+| 7.6.4 Public-Key Security Handler | ☐ | |
+| 7.6.4 Crypt Filters | ☐ | Don't seem to be used much |
+| 7.7 **Document Structure** | | |
+| 7.7.1 General | ☑ | Just info | 
+| 7.7.2 Document Catalog | ☐ | |
+| 7.7.3 Page Tree | ☐ | |
+| 7.7.4 Name Dictionary | ☐ | |
+| 7.8 **Content Streams and Resources** | | |
+| 7.9 **Common Data Structures** | | |
+| 7.9.1 General | ☑ | Just info |
+| 7.9.2 String Object Types | ☑ | |
+| 7.9.3 Text Streams | ☑ | |
+| 7.9.4 Dates | ☑ | |
+| 7.9.5 Rectangles | ☑ | |
+| 7.9.6 Name Trees | ☐ | |
+| 7.9.7 Number Trees | ☐ | |
+| 7.10 Functions | ☐ | |
+| 7.11 File Specifications | ☐ | |
+| 7.12 Extensions Dictionary | ☐ | |
+| 14.3.3 Document Information Dictionary | ☑ | |
