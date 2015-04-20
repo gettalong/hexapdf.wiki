@@ -36,7 +36,7 @@ At a glance: Reading and writing files with and without encryption works. Slight
 | 7.5.7 Object Streams | ☑ | |
 | 7.5.8 Cross-Reference Streams | ☑ | |
 | 7.6 **Encryption** | | Followed PDF2.0 spec|
-| 7.6.1 General | ☑ | |
+| 7.6.1 General | ☑ | EFF is not supported |
 | 7.6.2 General Encryption Algorithm | ☑ | |
 | 7.6.3 Standard Security Handler | ☑ | |
 | 7.6.4 Public-Key Security Handler | ☐ | |
