@@ -43,7 +43,7 @@ At a glance: Reading and writing files with and without encryption works. Slight
 | 7.6.4 Crypt Filters | ☐ | Don't seem to be used much |
 | 7.7 **Document Structure** | | |
 | 7.7.1 General | ☑ | Just info | 
-| 7.7.2 Document Catalog | ☐ | |
+| 7.7.2 Document Catalog | ☑ | |
 | 7.7.3 Page Tree | ☐ | |
 | 7.7.4 Name Dictionary | ☐ | |
 | 7.8 **Content Streams and Resources** | | |
@@ -53,9 +53,10 @@ At a glance: Reading and writing files with and without encryption works. Slight
 | 7.9.3 Text Streams | ☑ | |
 | 7.9.4 Dates | ☑ | |
 | 7.9.5 Rectangles | ☑ | |
-| 7.9.6 Name Trees | ☐ | |
-| 7.9.7 Number Trees | ☐ | |
+| 7.9.6 Name Trees | ☑ | |
+| 7.9.7 Number Trees | ☑ | |
 | 7.10 Functions | ☐ | |
 | 7.11 File Specifications | ☐ | |
 | 7.12 Extensions Dictionary | ☐ | |
+| 12.2 Viewer Preferences | ☑ | |
 | 14.3.3 Document Information Dictionary | ☑ | |
