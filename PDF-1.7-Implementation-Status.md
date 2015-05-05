@@ -44,7 +44,7 @@ At a glance: Reading and writing files with and without encryption works. Slight
 | 7.7 **Document Structure** | | |
 | 7.7.1 General | ☑ | Just info | 
 | 7.7.2 Document Catalog | ☑ | |
-| 7.7.3 Page Tree | ☐ | |
+| 7.7.3 Page Tree | ☑ | |
 | 7.7.4 Name Dictionary | ☐ | |
 | 7.8 **Content Streams and Resources** | | |
 | 7.9 **Common Data Structures** | | |
