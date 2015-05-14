@@ -60,3 +60,4 @@ At a glance: Reading and writing files with and without encryption works. Slight
 | 7.12 Extensions Dictionary | ☐ | |
 | 12.2 Viewer Preferences | ☑ | |
 | 14.3.3 Document Information Dictionary | ☑ | |
+| 14.4 File Identifiers | ☑ | |
