@@ -47,6 +47,8 @@ At a glance: Reading and writing files with and without encryption works. Slight
 | 7.7.3 Page Tree | ☑ | |
 | 7.7.4 Name Dictionary | ☑ | |
 | 7.8 **Content Streams and Resources** | | |
+| 7.8.1 General | ☑ | Just info |
+| 7.8.3 Resource Dictionaries | ☑ | |
 | 7.9 **Common Data Structures** | | |
 | 7.9.1 General | ☑ | Just info |
 | 7.9.2 String Object Types | ☑ | |
@@ -56,8 +58,9 @@ At a glance: Reading and writing files with and without encryption works. Slight
 | 7.9.6 Name Trees | ☑ | |
 | 7.9.7 Number Trees | ☑ | |
 | 7.10 Functions | ☐ | |
-| 7.11 File Specifications | ☐ | |
+| 7.11 File Specifications | ☑ | |
 | 7.12 Extensions Dictionary | ☐ | |
 | 12.2 Viewer Preferences | ☑ | |
+| 14.2 Procedure Sets | ☑ | |
 | 14.3.3 Document Information Dictionary | ☑ | |
 | 14.4 File Identifiers | ☑ | |
