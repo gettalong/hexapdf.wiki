@@ -60,6 +60,16 @@ At a glance: Reading and writing files with and without encryption works. Slight
 | 7.10 Functions | ☐ | |
 | 7.11 File Specifications | ☑ | |
 | 7.12 Extensions Dictionary | ☐ | |
+| 8 **Graphics** | | |
+| 8.1 General | ☑ | Just info |
+| 8.2 Graphics Objects | ☐ | |
+| 8.3 Coordinate Systems | ☑ | |
+| 8.4 **Graphics State** | | |
+| 8.4.1 General | ☑ | Except device-dependent parameters |
+| 8.4.2 Graphics Stack State | ☑ | |
+| 8.4.3 Details of Graphics State Parameters | ☑ | |
+| 8.4.4 Graphics State Operators | ☐ | |
+| 8.4.5 Graphics State Parameter Dictionaries | ☐ | |
 | 12.2 Viewer Preferences | ☑ | |
 | 14.2 Procedure Sets | ☑ | |
 | 14.3.3 Document Information Dictionary | ☑ | |
