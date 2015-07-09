@@ -68,7 +68,7 @@ At a glance: Reading and writing files with and without encryption works. Slight
 | 8.4.1 General | ☑ | Except device-dependent parameters |
 | 8.4.2 Graphics Stack State | ☑ | |
 | 8.4.3 Details of Graphics State Parameters | ☑ | |
-| 8.4.4 Graphics State Operators | ☐ | |
+| 8.4.4 Graphics State Operators | ☑ | |
 | 8.4.5 Graphics State Parameter Dictionaries | ☑ | |
 | 12.2 Viewer Preferences | ☑ | |
 | 14.2 Procedure Sets | ☑ | |
