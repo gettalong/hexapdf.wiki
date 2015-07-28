@@ -79,7 +79,7 @@ At a glance: Reading and writing files with and without encryption works. Slight
 | 8.6.6 Special Colour Spaces | ☐ | |
 | 8.6.7 Overprint Control | ☑ | Not applicable |
 | 8.6.8 Colour Operators | ☑ | |
-| 8.7 ** Patterns** | | |
+| 8.7 **Patterns** | | |
 | 8.8 **External Objects** | | |
 | 8.8.1 General | ☑ | |
 | 8.8.2 PostScript XObjects | ☐ | Not really useful|
