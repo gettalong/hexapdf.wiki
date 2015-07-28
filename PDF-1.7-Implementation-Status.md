@@ -70,6 +70,27 @@ At a glance: Reading and writing files with and without encryption works. Slight
 | 8.4.3 Details of Graphics State Parameters | ☑ | |
 | 8.4.4 Graphics State Operators | ☑ | |
 | 8.4.5 Graphics State Parameter Dictionaries | ☑ | |
+| 8.6 **Colour Spaces** | | |
+| 8.6.1 General | ☑ | Just info |
+| 8.6.2 Colour Values | ☑ | |
+| 8.6.3 Colour Space Families | ☑ | |
+| 8.6.4 Device Colour Spaces | ☑ | |
+| 8.6.5 CIE-Based Colour Spaces | ☐ | |
+| 8.6.6 Special Colour Spaces | ☐ | |
+| 8.6.7 Overprint Control | ☑ | Not applicable |
+| 8.6.8 Colour Operators | ☑ | |
+| 8.7 ** Patterns** | | |
+| 8.8 **External Objects** | | |
+| 8.8.1 General | ☑ | |
+| 8.8.2 PostScript XObjects | ☐ | Not really useful|
+| 8.9 **Images** | | |
+| 8.9.1 General | ☑ | Just info |
+| 8.9.2 Image Parameters | ☑ | |
+| 8.9.3 Sample Representation | ☑ | |
+| 8.9.4 Image Coordinate System | ☑ | |
+| 8.9.5 Image Dictionaries | ☑ | |
+| 8.9.6 Masked Images | ☐ | |
+| 8.9.7 Inline Images | ☐ | |
 | 12.2 Viewer Preferences | ☑ | |
 | 14.2 Procedure Sets | ☑ | |
 | 14.3.3 Document Information Dictionary | ☑ | |
