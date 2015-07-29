@@ -95,3 +95,4 @@ At a glance: Reading and writing files with and without encryption works. Slight
 | 14.2 Procedure Sets | ☑ | |
 | 14.3.3 Document Information Dictionary | ☑ | |
 | 14.4 File Identifiers | ☑ | |
+| 14.11.2 Page Boundaries | ☑ | |
