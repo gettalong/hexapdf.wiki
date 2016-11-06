@@ -1,7 +1,6 @@
 # Roadmap
 
-- [ ] PDF merge functionality for the hexapdf application
-- [ ] TrueType Subsetting Support
+- TrueType Subsetting Support
 
 # Feature Requests
 
