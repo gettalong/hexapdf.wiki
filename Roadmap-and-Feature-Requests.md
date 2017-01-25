@@ -1,7 +1,5 @@
 # Roadmap
 
-- TrueType Subsetting Support
-- Image Extraction
 
 # Feature Requests
 
