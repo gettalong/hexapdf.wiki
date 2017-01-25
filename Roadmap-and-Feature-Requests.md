@@ -10,3 +10,5 @@ Here you can list features that you would like to see in HexaPDF, one list item 
     > This can only be done once HexaPDF gained support for text layout similar to Prawn. But even then it is hard to do because a full HTML *and* CSS parser needs to be implemented, i.e. more or less a big part of a browser on top of HexaPDF. (gettalong)
 
 - pdf form support.  Both making pdf forms and filling them
+
+    > This will certainly be done. (gettalong)
