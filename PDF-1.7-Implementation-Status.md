@@ -91,8 +91,16 @@ At a glance: Reading and writing files with and without encryption works. Slight
 | 8.9.5 Image Dictionaries | ☑ | |
 | 8.9.6 Masked Images | ☐ | |
 | 8.9.7 Inline Images | ☐ | |
+| 9 **Text** | | No support for vertical writing |
+| 9.1 General | ☑ | Just info |
+| 9.2 Organization and Use of Fonts | ☑ | |
+| 9.3 Text State Parameters and Operators | ☑ | |
+| 9.4 Text Objects | ☑ | |
+| 9.5 Introduction to Font Data Structures | ☑ | |
 | 12.2 Viewer Preferences | ☑ | |
+| 14.1 General | ☑ | Just info |
 | 14.2 Procedure Sets | ☑ | |
 | 14.3.3 Document Information Dictionary | ☑ | |
 | 14.4 File Identifiers | ☑ | |
+| 14.6 Marked Content | ☑ | |
 | 14.11.2 Page Boundaries | ☑ | |
