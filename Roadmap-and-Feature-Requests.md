@@ -5,6 +5,9 @@
 - CLI: In-place processing of files
 - Data structures for composite fonts
 
+- Box layouting 
+
+
 # Feature Requests
 
 Here you can list features that you would like to see in HexaPDF, one list item per feature.
