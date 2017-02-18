@@ -1,11 +1,12 @@
 # Roadmap
 
-- Optional Content Groups (layers)
-- Optimization: Subsetting of embedded complete TrueType fonts
-- CLI: In-place processing of files
-- Data structures for composite fonts
-
-- Box layouting 
+- [ ] Optional Content Groups (layers)
+- [ ] Optimization: Subsetting of embedded complete TrueType fonts
+- [ ] CLI: In-place processing of files
+- [ ] CLI: Batch processing of PDF files
+- [ ] CLI: Output verbosity control
+- [x] Data structures for composite fonts
+- [ ] Box layouting 
 
 
 # Feature Requests
