@@ -1,7 +1,7 @@
 # Roadmap
 
 - Optional Content Groups (layers)
-- Optimization: Subsetting of embedded TrueType fonts
+- Optimization: Subsetting of embedded complete TrueType fonts
 - CLI: In-place processing of files
 - Data structures for composite fonts
 
