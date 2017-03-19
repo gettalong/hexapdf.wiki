@@ -1,7 +1,7 @@
 # Roadmap
 
 - [ ] Optional Content Groups (layers)
-- [ ] Optimization: Subsetting of embedded complete TrueType fonts
+- [x] Optimization: Subsetting of embedded complete TrueType fonts
 - [x] CLI: In-place processing of files
 - [x] CLI: Batch processing of PDF files
 - [x] CLI: Output verbosity control
