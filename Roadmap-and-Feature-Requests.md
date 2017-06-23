@@ -1,7 +1,5 @@
 # Roadmap
 
-- [ ] Box layouting
-- [ ] Support for kerning of TrueType fonts and the standard 14 PDF fonts
 - [ ] Support for OpenType tables that allow complex text layout (e.g. GPOS, GSUB, ...)
 - [ ] Optional Content Groups (layers)
 
