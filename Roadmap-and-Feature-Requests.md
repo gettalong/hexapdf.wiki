@@ -6,6 +6,7 @@
 - [ ] Support for OpenType tables that allow complex text layout (e.g. GPOS, GSUB, ...)
 - [ ] Smart text extraction with positioning, i.e. for representing the text of a PDF page in a terminal
 - [ ] New optimization option for images by using external image compressors
+- [ ] Page-wise box layouting (i.e. how to arrange boxes on a page given certain constraints like width, height and stretchability)
 - [ ] Optional Content Groups (layers)
 
 # Feature Requests
