@@ -1,8 +1,5 @@
 # Roadmap
 
-- [x] More styling options for texts represented by TextFragment objects (text color, text rendering style, superscript, subscript, ...)
-- [x] More general styling option for layout boxes (i.e. text fragments, inline boxes or text boxes), like background color, borders, links, ...
-- [x] Custom styling of layout boxes via callbacks
 - [ ] Support for OpenType tables that allow complex text layout (e.g. GPOS, GSUB, ...)
 - [ ] Smart text extraction with positioning, i.e. for representing the text of a PDF page in a terminal
 - [ ] New optimization option for images by using external image compressors
